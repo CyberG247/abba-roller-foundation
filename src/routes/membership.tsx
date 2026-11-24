@@ -967,10 +967,10 @@ function MembershipPage() {
                 <span>Mapped to all 774 LGAs Nationwide</span>
               </div>
               <Link
-                to="/admin"
+                to="/chapters"
                 className="flex items-center justify-between rounded-sm border border-hairline bg-surface px-4 py-3 font-semibold text-green-deep hover:border-green-deep/40"
               >
-                <span>Coordinator Registry Console</span>
+                <span>Regional Chapter Directory</span>
                 <ArrowRight className="size-3.5" />
               </Link>
             </div>

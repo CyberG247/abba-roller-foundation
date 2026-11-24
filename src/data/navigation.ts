@@ -243,7 +243,6 @@ export const FOOTER_COLUMNS: readonly {
       { label: "Founder's Desk", to: "/founder" },
       { label: "Contact & Referrals", to: "/contact" },
       { label: "Get Involved", to: "/get-involved" },
-      { label: "Admin Console", to: "/admin" },
       { label: "Privacy Policy", to: "/privacy" },
       { label: "Terms of Use", to: "/terms" },
       { label: "Accessibility Statement", to: "/accessibility" },

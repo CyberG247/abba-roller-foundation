@@ -63,9 +63,9 @@ function DynamicCmsPage() {
               </Link>
             </Button>
             <Button asChild variant="outline" size="lg" className="min-h-11 gap-2">
-              <Link to="/admin">
+              <Link to="/relief">
                 <ArrowLeft className="size-4" />
-                <span>Open CMS Builder</span>
+                <span>Explore Relief Programs</span>
               </Link>
             </Button>
           </div>
