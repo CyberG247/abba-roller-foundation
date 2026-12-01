@@ -6,8 +6,10 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 export function formatDate(iso: string): string {
-  if (!iso) return "";
-  return new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-NG", {
+  if (!iso || iso === "—") return "Date to be confirmed";
+  const parsed = new Date(`${iso}T00:00:00Z`);
+  if (Number.isNaN(parsed.getTime())) return "Date to be confirmed";
+  return parsed.toLocaleDateString("en-NG", {
     year: "numeric",
     month: "long",
     day: "numeric",

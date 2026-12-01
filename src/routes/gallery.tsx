@@ -4,7 +4,13 @@ import { Image, Maximize2, ChevronLeft, ChevronRight, MapPin } from "lucide-reac
 
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { cn } from "@/lib/utils";
-import { dutseSchoolGallery, ramadanGallery, tournamentGallery } from "@/data/galleries";
+import {
+  dutseSchoolGallery,
+  kanoHumanitarianGallery,
+  ramadanGallery,
+  tournamentGallery,
+  youthEmpowermentGallery,
+} from "@/data/galleries";
 import weeklyFoodMeals from "@/assets/weekly-food-distribution-meals.jpg";
 import weeklyFoodBeneficiaries from "@/assets/weekly-food-distribution-beneficiaries.jpg";
 
@@ -30,13 +36,42 @@ interface UnifiedPhoto {
   alt: string;
   title: string;
   category:
-    "Special Needs Education" | "Grassroots Football" | "Ramadan Relief" | "Weekly Nutrition";
+    | "Kano Humanitarian Outreach"
+    | "Youth Empowerment"
+    | "Special Needs Education"
+    | "Grassroots Football"
+    | "Ramadan Relief"
+    | "Weekly Nutrition";
   location: string;
   caption: string;
   date: string;
 }
 
 const ALL_PHOTOS: UnifiedPhoto[] = [
+  // Kano Hospital Hijab & Naibawa Community Hygiene Outreach Photos
+  ...kanoHumanitarianGallery.map((p) => ({
+    id: `kano-${p.id}`,
+    src: p.src,
+    alt: p.alt,
+    title: p.title,
+    category: "Kano Humanitarian Outreach" as const,
+    location: p.location || "Kano State",
+    caption: p.caption,
+    date: "Humanitarian Outreach",
+  })),
+
+  // Youth Empowerment Photos
+  ...youthEmpowermentGallery.map((p) => ({
+    id: `empowerment-${p.id}`,
+    src: p.src,
+    alt: p.alt,
+    title: p.title,
+    category: "Youth Empowerment" as const,
+    location: p.location || "Jigawa State",
+    caption: p.caption,
+    date: "Youth Empowerment",
+  })),
+
   // Dutse Photos
   ...dutseSchoolGallery.map((p) => ({
     id: `dutse-${p.id}`,
@@ -100,6 +135,8 @@ const ALL_PHOTOS: UnifiedPhoto[] = [
 
 const CATEGORIES = [
   "All",
+  "Kano Humanitarian Outreach",
+  "Youth Empowerment",
   "Special Needs Education",
   "Grassroots Football",
   "Ramadan Relief",
@@ -199,11 +236,11 @@ function GalleryPage() {
                 {ALL_PHOTOS.length} Verified Field Photographs
               </span>
               <span className="flex items-center gap-1.5">
-                <span className="size-2 rounded-full bg-emerald-400" />4 Key Program Categories
+                <span className="size-2 rounded-full bg-emerald-400" />6 Key Program Categories
               </span>
               <span className="flex items-center gap-1.5">
                 <span className="size-2 rounded-full bg-blue-400" />
-                Dutse, Gumel &amp; 10 Northern States
+                Kano, Dutse, Gumel &amp; 10 Northern States
               </span>
             </div>
           </div>

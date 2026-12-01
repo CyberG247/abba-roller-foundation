@@ -22,6 +22,10 @@ import footballTournamentTrophyPresentation from "@/assets/football-tournament-t
 import partnerRenewedHope from "@/assets/partner-renewed-hope.jpg";
 import partnerJigawaTso from "@/assets/partner-jigawa-tso.jpg";
 import partnerInnovatech from "@/assets/partner-innovatech.png";
+import expertAllianceHospitalHijabs1 from "@/assets/expert-alliance-hospital-kano-hijabs-1.jpg";
+import hospitalPharmacyHijabOutreach1 from "@/assets/hospital-pharmacy-hijab-outreach-1.jpg";
+import naibawaKanoPadsBuckets1 from "@/assets/naibawa-kano-pads-buckets-bowls-1.jpg";
+import jigawaDeputyGovernorBikes1 from "@/assets/jigawa-deputy-governor-youth-bike-empowerment.jpg";
 
 export const CMS_PLACEHOLDER = "—" as const;
 
@@ -81,10 +85,10 @@ export const programs: Program[] = [
     summary: "Education, skills development, mentorship and opportunity pathways for young people.",
     image: programYouth,
     imageAlt: "Young Nigerian people seated in a circle during an outdoor mentorship session",
-    focus: ["Mentorship", "Career pathways", "Civic participation"],
+    focus: ["Mentorship", "Career pathways", "Transport & enterprise empowerment"],
     body: [
-      "Nigeria's young population is its greatest asset. ARF focuses on the practical gap between potential and opportunity — guidance, mentorship, and access to learning that helps young people make their next decision with confidence.",
-      "Programmes are designed with young people rather than for them, and are structured so that participants can continue to engage as mentors and volunteers themselves.",
+      "Nigeria's young population is its greatest asset. ARF focuses on the practical gap between potential and opportunity — guidance, mentorship, enterprise tools, and access to learning that helps young people build independent livelihoods with confidence.",
+      "Across Jigawa State, youth empowerment has also included mobility and enterprise support championed by the Deputy Governor of Jigawa State, His Excellency Engr. Aminu Usman (Roller), equipping young people with motorcycles for their businesses or commercial hire.",
     ],
   },
   {
@@ -108,9 +112,10 @@ export const programs: Program[] = [
     summary: "Support for vulnerable individuals and communities through humanitarian assistance.",
     image: programFood,
     imageAlt: "A volunteer handing food staples to an elderly woman at a community distribution",
-    focus: ["Food aid", "Emergency response", "Household support"],
+    focus: ["Food aid", "Hospital & hygiene relief", "Household support"],
     body: [
-      "Humanitarian support is delivered where immediate need is greatest, and always in a manner that protects the dignity of the person receiving it. Distribution is coordinated with community leaders to reach households that are most often overlooked.",
+      "Humanitarian support is delivered where immediate need is greatest, and always in a manner that protects the dignity of the person receiving it. Distribution is coordinated with community leaders and local facilities to reach households and frontline workers who are often overlooked.",
+      "Recent humanitarian missions in Kano include distributing 100 hijabs to cleaning staff and others at Expert Alliance Hospital, extending hijab support at another hospital pharmacy location, and distributing 1,000 sanitary pads alongside shower buckets and plastic food bowls in Naibawa, Kano.",
       "Relief is treated as the beginning of a relationship, not the end of one — recipients are connected onward to our empowerment and skills programmes wherever possible.",
     ],
   },
@@ -144,6 +149,74 @@ export type Campaign = {
 };
 
 export const campaigns: Campaign[] = [
+  {
+    slug: "expert-alliance-hospital-kano-hijabs",
+    title: "Kano Hospital Humanitarian Outreach: 100 Hijabs for Cleaning Staff & Others",
+    kicker: "Hospital Staff Dignity & Community Care",
+    location: "Expert Alliance Hospital, Kano & Partner Hospital Location",
+    status: "Completed",
+    summary:
+      "100 hijabs were distributed at Expert Alliance Hospital, Kano to their cleaning staff and others, alongside a second hospital outreach providing branded ARF hijabs to hospital staff and community members.",
+    image: expertAllianceHospitalHijabs1,
+    imageAlt:
+      "Female cleaning staff at Expert Alliance Hospital, Kano wearing newly distributed pink Abba Roller Foundation hijabs alongside an ARF coordinator",
+    activities: [
+      "Distribution of 100 hijabs at Expert Alliance Hospital, Kano to cleaning staff and others",
+      "Additional hijab outreach carried out outside a partner hospital pharmacy location",
+      "Direct on-site engagement respecting healthcare support workers",
+      "Brand-verified ARF clothing items handed directly to recipients",
+    ],
+    body: [
+      "Hospital support workers and cleaners keep medical environments safe for patients every day, yet are rarely recognized in healthcare charity interventions.",
+      "As part of Abba Roller Foundation's humanitarian support in Kano, 100 hijabs were distributed at Expert Alliance Hospital, Kano directly to their cleaning staff and others.",
+      "The Foundation team also extended the hijab outreach to another hospital location, presenting branded ARF hijabs directly to women and support staff outside the facility's pharmacy block.",
+    ],
+  },
+  {
+    slug: "naibawa-kano-pads-buckets-food-relief",
+    title: "Naibawa, Kano Relief: 1,000 Sanitary Pads, Shower Buckets & Plastic Food Bowls",
+    kicker: "Kano Community Hygiene & Household Relief",
+    location: "Naibawa, Kano State",
+    status: "Completed",
+    summary:
+      "1,000 sanitary pads distributed at Naibawa, Kano together with shower buckets and plastic food bowls to strengthen menstrual hygiene and daily household welfare.",
+    image: naibawaKanoPadsBuckets1,
+    imageAlt:
+      "Abba Roller Foundation volunteers and community representatives in Naibawa, Kano standing with sacks of sanitary pads and black shower buckets",
+    activities: [
+      "Distribution of 1,000 sanitary pads in Naibawa, Kano",
+      "Provision of durable shower buckets for household bathing and sanitation",
+      "Provision of plastic food bowls for safe household food storage and serving",
+      "Community-led coordination with local Naibawa elders and women leaders",
+    ],
+    body: [
+      "Expanding its grassroots menstrual dignity and household welfare outreach across Kano State, Abba Roller Foundation mobilized to Naibawa, Kano.",
+      "During the outreach, 1,000 sanitary pads were distributed alongside black shower buckets and plastic food bowls (plastic rubbers for food) arranged directly for recipient households and women in the community.",
+      "By combining menstrual health supplies with practical bathing and kitchen essentials, the intervention addressed immediate household dignity needs in a single coordinated outreach.",
+    ],
+  },
+  {
+    slug: "jigawa-deputy-governor-youth-motorcycle-empowerment",
+    title: "Jigawa Youth Mobility Empowerment: Motorcycles for Business & Commercial Hire",
+    kicker: "Jigawa State Youth Livelihood Empowerment",
+    location: "Jigawa State, Nigeria",
+    status: "Completed",
+    summary:
+      "The Deputy Governor of Jigawa State, His Excellency Engr. Aminu Usman (Roller), empowered youth with motorcycles to support their personal businesses and commercial hire livelihoods.",
+    image: jigawaDeputyGovernorBikes1,
+    imageAlt:
+      "Youth beneficiaries in Jigawa State receiving new motorcycles for business and commercial hire through the empowerment of His Excellency Engr. Aminu Usman (Roller)",
+    activities: [
+      "Direct handover of motorcycles to youth beneficiaries in Jigawa State",
+      "Supporting independent youth transport businesses and commercial hire services",
+      "Enabling sustainable daily household income and self-reliance",
+    ],
+    body: [
+      "Youth unemployment requires practical, income-generating tools rather than short-lived handouts.",
+      "The Deputy Governor of Jigawa State, His Excellency Engr. Aminu Usman (Roller), empowered youth with numbers of motorcycles to support their small businesses or commercial hire operations.",
+      "Equipping young people with productive transport assets creates immediate daily earnings capacity that supports families and stimulates local commerce across Jigawa communities.",
+    ],
+  },
   {
     slug: "ramadan-food-support-10-states",
     title: "Ramadan Food Support: 1,500 Packages Across 10 States",
@@ -239,6 +312,64 @@ export type Story = {
 };
 
 export const stories: Story[] = [
+  {
+    slug: "expert-alliance-hospital-kano-hijab-outreach",
+    title: "100 hijabs distributed at Expert Alliance Hospital, Kano to cleaning staff and others",
+    category: "Campaign Update",
+    date: CMS_PLACEHOLDER,
+    author: "ARF Humanitarian Desk",
+    readingTime: "3 min read",
+    excerpt:
+      "100 hijabs were distributed at Expert Alliance Hospital, Kano to cleaning staff and others, alongside a second hospital outreach extending dignity to frontline hospital support workers.",
+    image: expertAllianceHospitalHijabs1,
+    imageAlt:
+      "Cleaning staff at Expert Alliance Hospital, Kano wearing newly distributed pink Abba Roller Foundation hijabs alongside a foundation delegate",
+    imagePosition: "object-[center_15%]",
+    body: [
+      "As part of its direct humanitarian support across Kano State, Abba Roller Foundation delivered an outreach at Expert Alliance Hospital, Kano.",
+      "During the visit, 100 hijabs were distributed at Expert Alliance Hospital, Kano to the facility's cleaning staff and other recipients on-site.",
+      "A second outreach team also visited another hospital location in the corridor, presenting branded ARF hijabs to hospital staff and community members outside the facility's pharmacy unit.",
+    ],
+  },
+  {
+    slug: "naibawa-kano-1000-pads-buckets-food-bowls",
+    title:
+      "1,000 sanitary pads, shower buckets, and plastic food bowls distributed in Naibawa, Kano",
+    category: "Campaign Update",
+    date: CMS_PLACEHOLDER,
+    author: "ARF Community Relief Desk",
+    readingTime: "3 min read",
+    excerpt:
+      "Abba Roller Foundation distributed 1,000 sanitary pads alongside shower buckets and plastic food bowls directly to beneficiaries in Naibawa, Kano.",
+    image: naibawaKanoPadsBuckets1,
+    imageAlt:
+      "Foundation coordinators in Naibawa, Kano alongside sacks of sanitary pads and black shower buckets ready for distribution",
+    body: [
+      "Working alongside community focal persons in Naibawa, Kano, the Abba Roller Foundation field team carried out a combined menstrual hygiene and household relief outreach.",
+      "A total of 1,000 sanitary pads were distributed together with durable black shower buckets and plastic food bowls for domestic food storage and serving.",
+      "Every beneficiary received a complete hygiene and household kit directly in the staged courtyard handover without intermediaries or fees.",
+    ],
+  },
+  {
+    slug: "jigawa-deputy-governor-youth-motorcycle-empowerment",
+    title:
+      "Deputy Governor of Jigawa State, Engr. Aminu Usman (Roller), empowers youth with motorcycles",
+    category: "Community Story",
+    date: CMS_PLACEHOLDER,
+    author: "ARF Youth Empowerment Desk",
+    readingTime: "3 min read",
+    excerpt:
+      "His Excellency Engr. Aminu Usman (Roller), Deputy Governor of Jigawa State, empowered young people with motorcycles to support their businesses or commercial hire.",
+    image: jigawaDeputyGovernorBikes1,
+    imageAlt:
+      "Youth beneficiaries in Jigawa State standing beside motorcycles handed over under the youth empowerment programme of Engr. Aminu Usman (Roller)",
+    imagePosition: "object-[center_20%]",
+    body: [
+      "Sustainable livelihood tools give young people a reliable path out of economic hardship.",
+      "The Deputy Governor of Jigawa State, His Excellency Engr. Aminu Usman (Roller), empowered youth across Jigawa State with motorcycles to support their businesses or commercial hire.",
+      "Recipients can immediately deploy the motorcycles for logistics, trade deliveries, or passenger transport, building steady household income and self-reliance.",
+    ],
+  },
   {
     slug: "ramadan-food-packages-10-states-distribution",
     title: "Ramadan of compassion: 1,500 food package pieces distributed across 10 Nigerian States",
@@ -475,8 +606,13 @@ export const verifiedFigures: ImpactMetric[] = [
   },
   {
     label: "Sanitary pads distributed",
-    value: "1,000+",
-    note: "Pad Up Nigerian Girls, Gumel LGA, Jigawa State",
+    value: "2,000+",
+    note: "Gumel LGA (Jigawa) & Naibawa (Kano State)",
+  },
+  {
+    label: "Hijabs distributed (Kano)",
+    value: "100+",
+    note: "Expert Alliance Hospital (cleaning staff & others) and partner hospital outreach",
   },
 ];
 
@@ -571,6 +707,73 @@ export const updateCategories: UpdateCategory[] = [
 ];
 
 export const updates: Update[] = [
+  {
+    id: "expert-alliance-hospital-kano-hijabs",
+    title: "100 hijabs distributed at Expert Alliance Hospital, Kano",
+    category: "Humanitarian Support",
+    date: CMS_PLACEHOLDER,
+    location: "Expert Alliance Hospital, Kano State",
+    summary:
+      "100 hijabs were distributed at Expert Alliance Hospital, Kano to their cleaning staff and others as part of the Foundation's humanitarian support outreach.",
+    image: expertAllianceHospitalHijabs1,
+    imageAlt:
+      "Cleaning staff at Expert Alliance Hospital, Kano wearing pink Abba Roller Foundation hijabs",
+    imagePosition: "object-[center_15%]",
+    highlights: [
+      "100 branded ARF hijabs handed directly to hospital cleaning staff and others",
+      "Delivered in person by the Abba Roller Foundation team in Kano",
+    ],
+  },
+  {
+    id: "hospital-pharmacy-hijab-outreach",
+    title: "Hijab support extended at another partner hospital location",
+    category: "Humanitarian Support",
+    date: CMS_PLACEHOLDER,
+    location: "Partner Hospital Facility",
+    summary:
+      "Foundation coordinators conducted an additional hijab distribution outreach outside another hospital pharmacy facility to support female staff and visitors.",
+    image: hospitalPharmacyHijabOutreach1,
+    imageAlt:
+      "Female recipients wearing branded pink Abba Roller Foundation hijabs outside a hospital pharmacy",
+    imagePosition: "object-[center_15%]",
+    highlights: [
+      "Direct handover outside the hospital pharmacy entrance",
+      "Supporting frontline support workers and community women",
+    ],
+  },
+  {
+    id: "naibawa-kano-pads-buckets-bowls",
+    title: "1,000 sanitary pads, shower buckets & plastic food bowls distributed in Naibawa",
+    category: "Pad Disbursement",
+    date: CMS_PLACEHOLDER,
+    location: "Naibawa, Kano State",
+    summary:
+      "1,000 sanitary pads distributed at Naibawa, Kano alongside shower buckets and plastic food bowls for local women and households.",
+    image: naibawaKanoPadsBuckets1,
+    imageAlt:
+      "Foundation team and community leaders in Naibawa, Kano alongside sacks of sanitary pads and black shower buckets",
+    highlights: [
+      "1,000 sanitary pads disbursed to community women and youth",
+      "Durable shower buckets and plastic food bowls included in each household kit",
+    ],
+  },
+  {
+    id: "jigawa-deputy-governor-youth-bikes",
+    title: "Youth motorcycle empowerment by Deputy Governor Engr. Aminu Usman (Roller)",
+    category: "Empowerment",
+    date: CMS_PLACEHOLDER,
+    location: "Jigawa State",
+    summary:
+      "The Deputy Governor of Jigawa State, His Excellency Engr. Aminu Usman (Roller), empowered youth with motorcycles to support their businesses or commercial hire.",
+    image: jigawaDeputyGovernorBikes1,
+    imageAlt:
+      "Youth beneficiaries in Jigawa State standing beside motorcycles provided through Engr. Aminu Usman (Roller)",
+    imagePosition: "object-[center_20%]",
+    highlights: [
+      "Motorcycles provided directly to youth beneficiaries across Jigawa State",
+      "Supports small-business delivery and commercial transport hire livelihoods",
+    ],
+  },
   {
     id: "grassroots-football-championship-peace-cup",
     title:

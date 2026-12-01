@@ -167,7 +167,11 @@ export function StoryCard({
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-semibold text-muted-foreground">
           <span className="text-brand-red uppercase tracking-[0.1em]">{story.category}</span>
           <span aria-hidden>·</span>
-          <time dateTime={story.date}>{formatDate(story.date)}</time>
+          {story.date === "—" ? (
+            <span>Date to be confirmed</span>
+          ) : (
+            <time dateTime={story.date}>{formatDate(story.date)}</time>
+          )}
           <span aria-hidden>·</span>
           <span>{story.readingTime}</span>
         </div>

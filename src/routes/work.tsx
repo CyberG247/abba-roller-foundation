@@ -22,6 +22,9 @@ import footballTrophyPresentation from "@/assets/football-tournament-trophy-pres
 import footballCashAwards from "@/assets/football-tournament-cash-awards.jpg";
 import ramadanDistributionBox from "@/assets/ramadan-food-packages-10-states.jpg";
 import weeklyFoodBeneficiaries from "@/assets/weekly-food-distribution-beneficiaries.jpg";
+import expertAllianceHospitalHijabs1 from "@/assets/expert-alliance-hospital-kano-hijabs-1.jpg";
+import naibawaKanoPadsBuckets1 from "@/assets/naibawa-kano-pads-buckets-bowls-1.jpg";
+import jigawaDeputyGovernorBikes1 from "@/assets/jigawa-deputy-governor-youth-bike-empowerment.jpg";
 
 const title = "Our Work & Field Portfolio — Abba Roller Foundation";
 const description =
@@ -57,11 +60,23 @@ interface WorkProject {
   ctaRoute?:
     | {
         to: "/stories/$slug";
-        params: { slug: "visually-impaired-school-dutse-jigawa" };
+        params: {
+          slug:
+            | "visually-impaired-school-dutse-jigawa"
+            | "expert-alliance-hospital-kano-hijab-outreach"
+            | "naibawa-kano-1000-pads-buckets-food-bowls"
+            | "jigawa-deputy-governor-youth-motorcycle-empowerment";
+        };
       }
     | {
         to: "/campaigns/$slug";
-        params: { slug: "weekly-community-food-distribution" };
+        params: {
+          slug:
+            | "weekly-community-food-distribution"
+            | "expert-alliance-hospital-kano-hijabs"
+            | "naibawa-kano-pads-buckets-food-relief"
+            | "jigawa-deputy-governor-youth-motorcycle-empowerment";
+        };
       };
   ctaText?: string;
 }
@@ -215,6 +230,87 @@ const PROJECTS: WorkProject[] = [
       "Direct cash bonuses awarded to tournament MVPs and winning team captains.",
       "Fostering civic harmony, sportsmanship, and discipline among young athletes.",
     ],
+  },
+  {
+    id: "charity-expert-alliance-kano-hijabs",
+    category: "charity",
+    subSection: "Charity & Outreach",
+    title: "Hospital Staff Hijab Distribution at Expert Alliance Hospital, Kano",
+    location: "Expert Alliance Hospital, Kano & Partner Hospital Location",
+    date: "Humanitarian Support",
+    image: expertAllianceHospitalHijabs1,
+    badge: "100 Hijabs",
+    badgeColor: "bg-rose-100 text-rose-800 border-rose-200",
+    summary:
+      "100 hijabs were distributed at Expert Alliance Hospital, Kano to their cleaning staff and others, plus an accompanying hijab outreach outside another partner hospital pharmacy.",
+    impactMetrics: [
+      { label: "Hijabs Disbursed", value: "100+ Units" },
+      { label: "Primary Site", value: "Expert Alliance" },
+      { label: "Recipients", value: "Cleaning Staff & Others" },
+    ],
+    details: [
+      "Direct distribution to hospital cleaning staff and frontline community beneficiaries.",
+      "Branded pink Abba Roller Foundation hijabs presented on-site at both hospital locations.",
+    ],
+    ctaRoute: {
+      to: "/stories/$slug",
+      params: { slug: "expert-alliance-hospital-kano-hijab-outreach" },
+    },
+    ctaText: "Read Outreach Story",
+  },
+  {
+    id: "charity-naibawa-kano-pads-buckets",
+    category: "charity",
+    subSection: "Charity & Outreach",
+    title: "1,000 Sanitary Pads, Shower Buckets & Food Bowls in Naibawa, Kano",
+    location: "Naibawa, Kano State",
+    date: "Humanitarian Support",
+    image: naibawaKanoPadsBuckets1,
+    badge: "1,000 Pads & Kits",
+    badgeColor: "bg-purple-100 text-purple-800 border-purple-200",
+    summary:
+      "1,000 sanitary pads distributed at Naibawa, Kano alongside durable shower buckets and plastic food bowls for women and households.",
+    impactMetrics: [
+      { label: "Sanitary Pads", value: "1,000 Packs" },
+      { label: "Bathing Care", value: "Shower Buckets" },
+      { label: "Household Utility", value: "Plastic Food Bowls" },
+    ],
+    details: [
+      "Distributed 1,000 sanitary pads in Naibawa alongside shower buckets and plastic food containers.",
+      "Coordinated directly with local community leaders for household pickup.",
+    ],
+    ctaRoute: {
+      to: "/stories/$slug",
+      params: { slug: "naibawa-kano-1000-pads-buckets-food-bowls" },
+    },
+    ctaText: "View Naibawa Outreach",
+  },
+  {
+    id: "charity-jigawa-youth-bikes-empowerment",
+    category: "charity",
+    subSection: "Charity & Outreach",
+    title: "Jigawa State Youth Motorcycle Empowerment Initiative",
+    location: "Jigawa State",
+    date: "Economic Empowerment",
+    image: jigawaDeputyGovernorBikes1,
+    badge: "Youth Mobility",
+    badgeColor: "bg-emerald-100 text-emerald-800 border-emerald-200",
+    summary:
+      "The Deputy Governor of Jigawa State, His Excellency Engr. Aminu Usman (Roller), empowered youth with motorcycles to support their businesses or commercial hire.",
+    impactMetrics: [
+      { label: "Asset Type", value: "Motorcycles" },
+      { label: "Purpose", value: "Business & Hire" },
+      { label: "Region", value: "Jigawa State" },
+    ],
+    details: [
+      "Direct handover of motorcycles to Jigawa youth for business deliveries or commercial transport hire.",
+      "Creates sustainable daily income and enterprise ownership.",
+    ],
+    ctaRoute: {
+      to: "/stories/$slug",
+      params: { slug: "jigawa-deputy-governor-youth-motorcycle-empowerment" },
+    },
+    ctaText: "Read Empowerment Story",
   },
 ];
 

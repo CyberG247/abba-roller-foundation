@@ -131,7 +131,7 @@ function ReliefPage() {
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading
             eyebrow="Active Disbursement Matrix"
-            title="Four Verified Channels to Frontline Communities"
+            title="Verified Channels to Frontline Communities"
             lede="Select a relief sector to inspect delivery scale, target beneficiaries, and on-ground verification mechanisms."
           />
 

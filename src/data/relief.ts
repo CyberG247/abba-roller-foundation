@@ -1,13 +1,18 @@
 import type { AppStaticRoute } from "./navigation";
 
 export type ReliefFilterCategory =
-  "All Channels" | "Food & Nutrition" | "Medical & Special Needs" | "Women & Girls";
+  | "All Channels"
+  | "Food & Nutrition"
+  | "Medical & Special Needs"
+  | "Women & Girls"
+  | "Youth & Livelihoods";
 
 export const RELIEF_TARGET_FILTERS: readonly ReliefFilterCategory[] = [
   "All Channels",
   "Food & Nutrition",
   "Medical & Special Needs",
   "Women & Girls",
+  "Youth & Livelihoods",
 ];
 
 export interface ReliefChannel {
@@ -96,6 +101,38 @@ export const RELIEF_CHANNELS: readonly ReliefChannel[] = [
     verificationMethod: "School principal attendance logs & petty-trade beneficiary verification",
     campaignSlug: "pad-up-nigerian-girls",
     anchorId: "football-tournament",
+  },
+  {
+    id: "kano-hospital-hijab-hygiene-relief",
+    title: "Hospital Staff Hijab Support & Community Hygiene Kits (Kano)",
+    kicker: "Channel 05 · Kano Hospital & Household Dignity Aid",
+    category: "Medical & Special Needs",
+    scaleMetric: "100 hijabs (Expert Alliance) · 1,000 pads + buckets & bowls (Naibawa)",
+    cadence: "Hospital & ward outreaches",
+    coverage: "Expert Alliance Hospital, Naibawa & partner hospital facilities, Kano",
+    summary:
+      "Direct distribution of 100 branded hijabs to hospital cleaning staff and community recipients at Expert Alliance Hospital and a partner hospital facility, alongside 1,000 sanitary pads, shower buckets, and plastic food bowls distributed in Naibawa, Kano.",
+    targetGroups: [
+      "Hospital Cleaning & Support Staff",
+      "Women & Adolescent Girls",
+      "Naibawa Households",
+    ],
+    verificationMethod: "On-site facility handover & field photography logs",
+    campaignSlug: "naibawa-kano-pads-buckets-food-relief",
+  },
+  {
+    id: "jigawa-youth-motorcycle-empowerment",
+    title: "Youth Mobility & Business Empowerment (Motorcycles)",
+    kicker: "Channel 06 · Jigawa Livelihood & Self-Reliance Initiative",
+    category: "Youth & Livelihoods",
+    scaleMetric: "Commercial motorcycles for youth hire & enterprise",
+    cadence: "Targeted empowerment cohorts",
+    coverage: "Jigawa State Youth Corridors",
+    summary:
+      "Supported by His Excellency Engr. Aminu Usman (Roller), Deputy Governor of Jigawa State, equipping young entrepreneurs with motorcycles to launch transport hire and small-business logistics.",
+    targetGroups: ["Unemployed Youth", "Commercial Riders & Micro-Entrepreneurs"],
+    verificationMethod: "Direct beneficiary handover documentation",
+    campaignSlug: "jigawa-deputy-governor-youth-motorcycle-empowerment",
   },
 ];
 

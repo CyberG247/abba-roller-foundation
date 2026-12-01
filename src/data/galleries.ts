@@ -34,6 +34,17 @@ import footballTournamentSpectatorStandsGroup from "@/assets/football-tournament
 import footballTournamentVipSpectatorsFounder from "@/assets/football-tournament-vip-spectators-founder.jpg";
 import footballTournamentDelegatesDiscussion from "@/assets/football-tournament-delegates-discussion.jpg";
 
+import expertAllianceHospitalHijabs1 from "@/assets/expert-alliance-hospital-kano-hijabs-1.jpg";
+import expertAllianceHospitalHijabs2 from "@/assets/expert-alliance-hospital-kano-hijabs-2.jpg";
+import hospitalPharmacyHijabOutreach1 from "@/assets/hospital-pharmacy-hijab-outreach-1.jpg";
+import hospitalPharmacyHijabOutreach2 from "@/assets/hospital-pharmacy-hijab-outreach-2.jpg";
+import naibawaKanoPadsBuckets1 from "@/assets/naibawa-kano-pads-buckets-bowls-1.jpg";
+import naibawaKanoPadsBuckets2 from "@/assets/naibawa-kano-pads-buckets-bowls-2.jpg";
+import naibawaKanoPadsBuckets3 from "@/assets/naibawa-kano-pads-buckets-bowls-3.jpg";
+import naibawaKanoPadsBuckets4 from "@/assets/naibawa-kano-pads-buckets-bowls-4.jpg";
+import naibawaKanoPadsBuckets5 from "@/assets/naibawa-kano-pads-buckets-bowls-5.jpg";
+import jigawaDeputyGovernorBikes1 from "@/assets/jigawa-deputy-governor-youth-bike-empowerment.jpg";
+
 export interface FieldPhoto {
   id: string;
   src: string;
@@ -41,6 +52,7 @@ export interface FieldPhoto {
   title: string;
   category: string;
   caption: string;
+  location?: string;
   aspectRatio?: string;
   isMainHeadImage?: boolean;
 }
@@ -355,5 +367,114 @@ export const tournamentGallery: TournamentPhoto[] = [
     category: "Ceremony & Leadership",
     caption:
       "Founder Hon. Usman Aminu Usman engaging in active consultations with tournament organizers, team managers, and ARF youth coordinators to plan future youth sports leagues.",
+  },
+];
+
+export const kanoHumanitarianGallery: GalleryPhoto[] = [
+  {
+    id: "expert-alliance-kano-hijabs-1",
+    src: expertAllianceHospitalHijabs1,
+    alt: "Female cleaning staff at Expert Alliance Hospital, Kano wearing newly distributed pink Abba Roller Foundation hijabs alongside a foundation delegate",
+    title: "100 Hijabs Distributed at Expert Alliance Hospital, Kano",
+    category: "Hospital Support & Dignity",
+    location: "Expert Alliance Hospital, Kano",
+    caption:
+      "100 hijabs were distributed at Expert Alliance Hospital, Kano to their cleaning staff and others as part of the Foundation's humanitarian support outreach.",
+    isMainHeadImage: true,
+  },
+  {
+    id: "expert-alliance-kano-hijabs-2",
+    src: expertAllianceHospitalHijabs2,
+    alt: "Hospital support staff wearing branded pink Abba Roller Foundation hijabs with an ARF team member inside Expert Alliance Hospital, Kano",
+    title: "Expert Alliance Hospital Staff Hijab Handover",
+    category: "Hospital Support & Dignity",
+    location: "Expert Alliance Hospital, Kano",
+    caption:
+      "Hospital cleaning staff and recipients posing with an ARF coordinator after receiving branded Abba Roller Foundation hijabs at Expert Alliance Hospital, Kano.",
+  },
+  {
+    id: "hospital-pharmacy-hijab-outreach-1",
+    src: hospitalPharmacyHijabOutreach1,
+    alt: "Women recipients wearing branded pink Abba Roller Foundation hijabs alongside an ARF coordinator outside a hospital pharmacy",
+    title: "Hospital Pharmacy Hijab Distribution Outreach",
+    category: "Hospital Support & Dignity",
+    location: "Partner Hospital Location",
+    caption:
+      "Foundation outreach extending hijab distribution to hospital cleaning staff and community beneficiaries at another hospital location.",
+  },
+  {
+    id: "hospital-pharmacy-hijab-outreach-2",
+    src: hospitalPharmacyHijabOutreach2,
+    alt: "Beneficiaries wearing pink Abba Roller Foundation hijabs standing with ARF delegates outside the hospital pharmacy entrance",
+    title: "Hospital Facility Hijab Presentation & Team Support",
+    category: "Hospital Support & Dignity",
+    location: "Partner Hospital Location",
+    caption:
+      "ARF coordinators alongside female staff recipients wearing Foundation hijabs outside the hospital pharmacy during community outreach.",
+  },
+  {
+    id: "naibawa-kano-pads-buckets-1",
+    src: naibawaKanoPadsBuckets1,
+    alt: "Abba Roller Foundation volunteers and community leaders in Naibawa, Kano standing with large sacks of sanitary pads and stacks of black shower buckets",
+    title: "1,000 Sanitary Pads & Shower Buckets in Naibawa, Kano",
+    category: "Hygiene & Household Relief",
+    location: "Naibawa, Kano State",
+    caption:
+      "1,000 sanitary pads distributed at Naibawa, Kano alongside shower buckets and plastic food bowls for households and women in the community.",
+    isMainHeadImage: true,
+  },
+  {
+    id: "naibawa-kano-pads-buckets-2",
+    src: naibawaKanoPadsBuckets2,
+    alt: "ARF field coordinators with Naibawa, Kano community representatives displaying sanitary pad sacks, shower buckets, and plastic food bowls",
+    title: "Naibawa Community Mobilization & Relief Handover",
+    category: "Hygiene & Household Relief",
+    location: "Naibawa, Kano State",
+    caption:
+      "Local community leaders and Foundation delegates coordinating direct distribution of 1,000 sanitary pads, shower buckets, and plastic food bowls in Naibawa, Kano.",
+  },
+  {
+    id: "naibawa-kano-pads-buckets-3",
+    src: naibawaKanoPadsBuckets3,
+    alt: "Close-up of Heavy Flow sanitary pad sacks and stacked black shower buckets topped with red plastic food bowls in Naibawa, Kano",
+    title: "Sanitary Packs, Shower Buckets & Plastic Food Bowls",
+    category: "Hygiene & Household Relief",
+    location: "Naibawa, Kano State",
+    caption:
+      "Bulk sanitary pad packs, black bathing buckets, and red plastic food bowls staged for direct household distribution in Naibawa, Kano.",
+  },
+  {
+    id: "naibawa-kano-pads-buckets-4",
+    src: naibawaKanoPadsBuckets4,
+    alt: "ARF team coordinator speaking with female community leaders during the Naibawa, Kano hygiene and household relief outreach",
+    title: "Direct Beneficiary Coordination in Naibawa",
+    category: "Hygiene & Household Relief",
+    location: "Naibawa, Kano State",
+    caption:
+      "ARF coordinator verifying distribution logistics directly with community women representatives at Naibawa, Kano.",
+  },
+  {
+    id: "naibawa-kano-pads-buckets-5",
+    src: naibawaKanoPadsBuckets5,
+    alt: "Rows of shower buckets, colorful plastic food bowls, and individual sanitary pad packs arranged across the courtyard for Naibawa recipients",
+    title: "Complete Relief Kits Staged for Household Pickup",
+    category: "Hygiene & Household Relief",
+    location: "Naibawa, Kano State",
+    caption:
+      "Courtyard staging showing individual black shower buckets paired with plastic food bowls and sanitary pad packs prepared for Naibawa beneficiaries.",
+  },
+];
+
+export const youthEmpowermentGallery: GalleryPhoto[] = [
+  {
+    id: "jigawa-deputy-governor-youth-bikes-1",
+    src: jigawaDeputyGovernorBikes1,
+    alt: "The Deputy Governor of Jigawa State, His Excellency Engr. Aminu Usman (Roller), empowering youth beneficiaries with new motorcycles for business and commercial hire",
+    title: "Jigawa Youth Motorcycle Empowerment Initiative",
+    category: "Youth Livelihood & Mobility",
+    location: "Jigawa State",
+    caption:
+      "The Deputy Governor of Jigawa State, His Excellency Engr. Aminu Usman (Roller), empowered youth with motorcycles to support their businesses and commercial hire livelihoods.",
+    isMainHeadImage: true,
   },
 ];
