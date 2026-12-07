@@ -15,6 +15,8 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { SiteHeader } from "../components/site/SiteHeader";
 import { SiteFooter } from "../components/site/SiteFooter";
+import { UpgradeBlankPage } from "../components/site/UpgradeBlankPage";
+import { SITE_UPGRADE_MODE } from "../data/siteMode";
 import { Toaster } from "../components/ui/sonner";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
@@ -195,6 +197,16 @@ function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const isAdminRoute = pathname.startsWith("/admin");
+
+  if (!isAdminRoute && SITE_UPGRADE_MODE) {
+    return (
+      <QueryClientProvider client={queryClient}>
+        <main id="main">
+          <UpgradeBlankPage />
+        </main>
+      </QueryClientProvider>
+    );
+  }
 
   return (
     <QueryClientProvider client={queryClient}>
